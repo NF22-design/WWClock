@@ -1,0 +1,19 @@
+[
+    ["eastAsia", "East Asia"],
+    ["southEastAsia", "South-East Asia"],
+    ["southAsia", "South Asia"],
+    ["westAsia", "West Asia"],
+    ["centralAsia", "Central Asia"],
+    ["northAfrica", "North Africa"],
+    ["subSaharanAfrica", "Sub-Saharan Africa"],
+    ["southernAfrica", "Southern Africa"],
+    ["northAmerica", "North America"],
+    ["centralAmerica", "Central America"],
+    ["southAmerica", "South America"],
+    ["carribean", "The Carribean"],
+    ["westernEurope", "Western Europe"],
+    ["easternEurope", "Eastern Europe"],
+    ["centralEurope", "Central Europe"],
+    ["northernEurope", "Northern Europe"],
+    ["oceania", "Oceania"]
+]

@@ -1,0 +1,232 @@
+{
+  "eastAsia": [
+    ["China", "Asia/Beijing"],
+    ["Japan", "Asia/Tokyo"],
+    ["North Korea", "Asia/Pyongyang"],
+    ["South Korea", "Asia/Seoul"],
+    ["Mongolia", "Asia/Ulaanbaatar"],
+    ["Taiwan", "Asia/Taipei"]
+  ],
+
+  "southAsia": [
+    ["Afghanistan", "Asia/Kabul"],
+    ["Bangladesh", "Asia/Dhaka"],
+    ["Bhutan", "Asia/Thimphu"],
+    ["India", "Asia/Kolkata"],
+    ["Maldives", "Indian/Maldives"],
+    ["Nepal", "Asia/Kathmandu"],
+    ["Pakistan", "Asia/Karachi"],
+    ["Sri Lanka", "Asia/Colombo"]
+  ],
+
+  "centralAsia": [
+    ["Kazakhstan", "Asia/Astana"],
+    ["Kyrgyzstan", "Asia/Bishkek"],
+    ["Tajikistan", "Asia/Dushanbe"],
+    ["Turkmenistan", "Asia/Ashgabat"],
+    ["Uzbekistan", "Asia/Tashkent"]
+  ],
+
+  "westAsia": [
+    ["Armenia", "Asia/Yerevan"],
+    ["Azerbaijan", "Asia/Baku"],
+    ["Bahrain", "Asia/Bahrain"],
+    ["Cyprus", "Asia/Nicosia"],
+    ["Georgia", "Asia/Tbilisi"],
+    ["Iran", "Asia/Tehran"],
+    ["Iraq", "Asia/Baghdad"],
+    ["Israel", "Asia/Jerusalem"],
+    ["Jordan", "Asia/Amman"],
+    ["Kuwait", "Asia/Kuwait"],
+    ["Lebanon", "Asia/Beirut"],
+    ["Oman", "Asia/Muscat"],
+    ["Qatar", "Asia/Qatar"],
+    ["Saudi Arabia", "Asia/Riyadh"],
+    ["Syria", "Asia/Damascus"],
+    ["Turkey", "Europe/Istanbul"],
+    ["United Arab Emirates", "Asia/Dubai"],
+    ["Yemen", "Asia/Aden"]
+  ],
+
+  "southEastAsia": [
+    ["Brunei", "Asia/Brunei"],
+    ["Cambodia", "Asia/Phnom_Penh"],
+    ["Indonesia", "Asia/Jakarta"],
+    ["Laos", "Asia/Vientiane"],
+    ["Malaysia", "Asia/Kuala_Lumpur"],
+    ["Myanmar", "Asia/Yangon"],
+    ["Philippines", "Asia/Manila"],
+    ["Singapore", "Asia/Singapore"],
+    ["Thailand", "Asia/Bangkok"],
+    ["Timor-Leste", "Asia/Dili"],
+    ["Vietnam", "Asia/Ho_Chi_Minh"]
+  ],
+
+  "northAfrica": [
+    ["Algeria", "Africa/Algiers"],
+    ["Egypt", "Africa/Cairo"],
+    ["Libya", "Africa/Tripoli"],
+    ["Morocco", "Africa/Casablanca"],
+    ["Sudan", "Africa/Khartoum"],
+    ["Tunisia", "Africa/Tunis"]
+  ],
+
+  "subSaharanAfrica": [
+    ["Angola", "Africa/Luanda"],
+    ["Benin", "Africa/Porto-Novo"],
+    ["Botswana", "Africa/Gaborone"],
+    ["Burkina Faso", "Africa/Ouagadougou"],
+    ["Burundi", "Africa/Bujumbura"],
+    ["Cameroon", "Africa/Douala"],
+    ["Central African Republic", "Africa/Bangui"],
+    ["Chad", "Africa/Ndjamena"],
+    ["Comoros", "Indian/Comoro"],
+    ["Republic of the Congo", "Africa/Brazzaville"],
+    ["Democratic Republic of the Congo", "Africa/Kinshasa"],
+    ["Djibouti", "Africa/Djibouti"],
+    ["Equatorial Guinea", "Africa/Malabo"],
+    ["Eritrea", "Africa/Asmara"],
+    ["Eswatini", "Africa/Mbabane"],
+    ["Ethiopia", "Africa/Addis_Ababa"],
+    ["Gabon", "Africa/Libreville"],
+    ["Gambia", "Africa/Banjul"],
+    ["Ghana", "Africa/Accra"],
+    ["Guinea", "Africa/Conakry"],
+    ["Guinea-Bissau", "Africa/Bissau"],
+    ["Ivory Coast", "Africa/Abidjan"],
+    ["Kenya", "Africa/Nairobi"],
+    ["Lesotho", "Africa/Maseru"],
+    ["Liberia", "Africa/Monrovia"],
+    ["Madagascar", "Indian/Antananarivo"],
+    ["Malawi", "Africa/Blantyre"],
+    ["Mali", "Africa/Bamako"],
+    ["Mauritania", "Africa/Nouakchott"],
+    ["Mauritius", "Indian/Mauritius"],
+    ["Mozambique", "Africa/Maputo"],
+    ["Namibia", "Africa/Windhoek"],
+    ["Niger", "Africa/Niamey"],
+    ["Nigeria", "Africa/Lagos"],
+    ["Rwanda", "Africa/Kigali"],
+    ["Sao Tome and Principe", "Africa/Sao_Tome"],
+    ["Senegal", "Africa/Dakar"],
+    ["Seychelles", "Indian/Mahe"],
+    ["Sierra Leone", "Africa/Freetown"],
+    ["Somalia", "Africa/Mogadishu"],
+    ["South Sudan", "Africa/Juba"],
+    ["Tanzania", "Africa/Dar_es_Salaam"],
+    ["Togo", "Africa/Lome"],
+    ["Uganda", "Africa/Kampala"],
+    ["Zambia", "Africa/Lusaka"],
+    ["Zimbabwe", "Africa/Harare"]
+  ],
+
+  "southernAfrica": [
+    ["Botswana", "Africa/Gaborone"],
+    ["Eswatini", "Africa/Mbabane"],
+    ["Lesotho", "Africa/Maseru"],
+    ["Namibia", "Africa/Windhoek"],
+    ["South Africa", "Africa/Johannesburg"]
+  ],
+
+  "northAmerica": [
+    ["Canada", "America/Toronto"],
+    ["United States", "America/Washington"],
+    ["Mexico", "America/Mexico_City"]
+  ],
+
+  "centralAmerica": [
+    ["Belize", "America/Belize"],
+    ["Costa Rica", "America/Costa_Rica"],
+    ["El Salvador", "America/El_Salvador"],
+    ["Guatemala", "America/Guatemala"],
+    ["Honduras", "America/Tegucigalpa"],
+    ["Nicaragua", "America/Managua"],
+    ["Panama", "America/Panama"]
+  ],
+
+  "carribean": [
+    ["Antigua and Barbuda", "America/Antigua"],
+    ["Bahamas", "America/Nassau"],
+    ["Barbados", "America/Barbados"],
+    ["Cuba", "America/Havana"],
+    ["Dominica", "America/Dominica"],
+    ["Dominican Republic", "America/Santo_Domingo"],
+    ["Grenada", "America/Grenada"],
+    ["Haiti", "America/Port-au-Prince"],
+    ["Jamaica", "America/Jamaica"],
+    ["Saint Kitts and Nevis", "America/St_Kitts"],
+    ["Saint Lucia", "America/St_Lucia"],
+    ["Saint Vincent and the Grenadines", "America/St_Vincent"],
+    ["Trinidad and Tobago", "America/Port_of_Spain"]
+  ],
+
+  "southAmerica": [
+    ["Argentina", "America/Buenos_Aires"],
+    ["Bolivia", "America/La_Paz"],
+    ["Brazil", "America/Sao_Paulo"],
+    ["Chile", "America/Santiago"],
+    ["Colombia", "America/Bogota"],
+    ["Ecuador", "America/Quito"],
+    ["Guyana", "America/Guyana"],
+    ["Paraguay", "America/Asuncion"],
+    ["Peru", "America/Lima"],
+    ["Suriname", "America/Paramaribo"],
+    ["Uruguay", "America/Montevideo"],
+    ["Venezuela", "America/Caracas"]
+  ],
+
+  "westernEurope": [
+    ["Austria", "Europe/Vienna"],
+    ["Belgium", "Europe/Brussels"],
+    ["France", "Europe/Paris"],
+    ["Germany", "Europe/Berlin"],
+    ["Ireland", "Europe/Dublin"],
+    ["Luxembourg", "Europe/Luxembourg"],
+    ["Netherlands", "Europe/Amsterdam"],
+    ["Switzerland", "Europe/Zurich"]
+  ],
+
+  "centralEurope": [
+    ["Czech Republic", "Europe/Prague"],
+    ["Hungary", "Europe/Budapest"],
+    ["Poland", "Europe/Warsaw"],
+    ["Slovakia", "Europe/Bratislava"]
+  ],
+
+  "easternEurope": [
+    ["Belarus", "Europe/Minsk"],
+    ["Bulgaria", "Europe/Sofia"],
+    ["Moldova", "Europe/Chisinau"],
+    ["Romania", "Europe/Bucharest"],
+    ["Russia", "Europe/Moscow"],
+    ["Ukraine", "Europe/Kyiv"]
+  ],
+
+  "northernEurope": [
+    ["Denmark", "Europe/Copenhagen"],
+    ["Estonia", "Europe/Tallinn"],
+    ["Finland", "Europe/Helsinki"],
+    ["Iceland", "Atlantic/Reykjavik"],
+    ["Latvia", "Europe/Riga"],
+    ["Lithuania", "Europe/Vilnius"],
+    ["Norway", "Europe/Oslo"],
+    ["Sweden", "Europe/Stockholm"]
+  ],
+
+  "oceania": [
+    ["Australia", "Australia/Sydney"],
+    ["Fiji", "Pacific/Fiji"],
+    ["Kiribati", "Pacific/Tarawa"],
+    ["Marshall Islands", "Pacific/Majuro"],
+    ["Micronesia", "Pacific/Pohnpei"],
+    ["Nauru", "Pacific/Nauru"],
+    ["New Zealand", "Pacific/Auckland"],
+    ["Palau", "Pacific/Palau"],
+    ["Papua New Guinea", "Pacific/Port_Moresby"],
+    ["Samoa", "Pacific/Apia"],
+    ["Solomon Islands", "Pacific/Guadalcanal"],
+    ["Tonga", "Pacific/Tongatapu"],
+    ["Tuvalu", "Pacific/Funafuti"],
+    ["Vanuatu", "Pacific/Efate"]
+  ]
+}
